@@ -205,6 +205,11 @@ nav .cart{
     top: 10px;
     right: 30px;   
 }
+nav{
+  
+    background-color: rgb(87, 85, 85);
+   
+}
 
 }
 
@@ -278,6 +283,11 @@ nav .cart{
 .card{
     width: 270px;
     height: 400px;
+}
+nav{
+  
+    background-color: rgb(87, 85, 85);
+   
 }
 
 }
@@ -353,6 +363,11 @@ nav .cart{
     width: 350px;
     height: 400px;
 }
+nav{
+  
+    background-color: rgb(87, 85, 85);
+   
+}
 
 }
 
@@ -388,6 +403,11 @@ nav .cart{
     border-radius: 10px;
 }
  
+nav{
+  
+    background-color: rgb(87, 85, 85);
+   
+}
 }
 
 @media (min-width: 1200px) and (max-width: 1399px) {
@@ -420,6 +440,10 @@ nav .cart{
     /* left: 20px; */
     border-radius: 10px;
 }
-
+nav{
+  
+    background-color: rgb(87, 85, 85);
+   
+}
 
 }
